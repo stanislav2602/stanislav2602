@@ -52,6 +52,9 @@ Full-stack приложение: Django + DRF + PostgreSQL + JWT на бэкен
 ### 🤖 [English Telegram Bot](https://github.com/stanislav2602/english-telegram-bot)
 Бот для изучения английских слов на Python с использованием Telegram Bot API.
 
+### [HH Smart Parser](https://github.com/stanislav2602/hh_smart_parser)
+Telegram-бот, который ищет вакансии на hh.ru и оценивает их под резюме с помощью локальной LLM (Ollama).
+
 ---
 
 ## 🎓 Образование
