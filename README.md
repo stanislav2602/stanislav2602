@@ -55,6 +55,8 @@ Full-stack приложение: Django + DRF + PostgreSQL + JWT на бэкен
 ### [HH Smart Parser](https://github.com/stanislav2602/hh_smart_parser)
 Telegram-бот, который ищет вакансии на hh.ru и оценивает их под резюме с помощью локальной LLM (Ollama).
 
+### [Finance](https://github.com/stanislav2602/Finance)
+Приложение для учёта денег в рублях: доходы, расходы, категории, бюджет на месяц и графики.
 ---
 
 ## 🎓 Образование
