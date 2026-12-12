@@ -1,85 +1,76 @@
-# Привет, я Станислав 👋
+# Привет, я Станислав
 
-**Python/Django + React разработчик**
+**Python / Django + React**
 
-Ищу интересные проекты на фрилансе и рассматриваю предложения о работе. Есть коммерческий опыт разработки и интеграции сложных внешних API.
+Делаю бэкенд, интеграции с внешними API и личные кабинеты.
+Коммерческий опыт: карточки филиалов (Яндекс.Карты, 2ГИС, Google Business Profile)
+и кабинет для работы с отзывами маркетплейсов (Ozon, Google).
 
----
-
-## 🛠️ Стек
-
-**Backend:** Python, Django, Django REST Framework, PostgreSQL, JWT, Docker, фоновые задачи (workers)  
-**Frontend:** JavaScript, React, Redux Toolkit, React Router, Axios, HTML, CSS  
-**Инструменты:** Git, GitHub Actions, Nginx, Gunicorn, Linux (VPS), Excel (импорт/экспорт)
+Открыт к проектной работе и предложениям в штат, удалённо.
 
 ---
 
-## 💼 Опыт
+## Стек
 
-**Победа Digital Agency** — Санкт-Петербург (удаленно)
-
-**Проектная работа**  
-*Октябрь 2026 — Ноябрь 2026*
-- Разработка коммерческой платформы для управления карточками филиалов на площадках Яндекс.Карты, 2ГИС и Google Business Profile.
-- Реализация слоя адаптеров для унификации работы с API площадок (создание, редактирование, привязка, закрытие карточек).
-- Разработка фоновой обработки данных: очередь изменений, воркеры, механизмы повторных попыток (retry), обработка таймаутов, защита от конфликтов.
-- Массовый импорт и экспорт данных в Excel (карточки, товары, цены).
-- Написание фронтенда на React/Redux Toolkit для личного кабинета (таблицы, фильтры, статусы).
-- Обеспечение отказоустойчивости системы и ведение журнала аудита.
-
-**Стажировка**  
-*Март 2026 — Июнь 2026*
-- Интеграция Ozon Seller API: работа с отзывами, вопросами и ответами, публикация, проверка дублей, генерация ответов через промпты, биллинг.
-- Интеграция Google Business Profile: OAuth-авторизация, Google Maps, получение локаций и отзывов, публикация ответов, тарификация.
-- Разработка механизмов hard-stop для Telegram, VK, MAX, 2ГИС, Яндекс.
-- Работа с Docker, аналитикой, фильтрами и настройками.
-- По итогам стажировки рекомендован к дальнейшему сотрудничеству, позже переведен на оплачиваемый проект.
+**Backend:** Python, Django, Django REST Framework, PostgreSQL, Docker, фоновые воркеры, JWT  
+**Frontend:** JavaScript, React, Redux Toolkit, React Router, Axios  
+**Инфра:** Git, GitHub Actions, Nginx, Gunicorn, Linux (VPS)  
+**Данные:** импорт и экспорт Excel
 
 ---
 
-## 📂 Проекты
+## Опыт
 
-### ☁️ [My Cloud — облачное хранилище](https://github.com/stanislav2602/my-cloud-diplom-)
-Full-stack приложение: Django + DRF + PostgreSQL + JWT на бэкенде, React + Redux Toolkit на фронтенде.  
-Загрузка, скачивание, переименование, удаление файлов, публичные ссылки, разграничение прав.
+**Победа Digital Agency** — Санкт-Петербург, удалённо
 
-### 🎮 [Goblin Game](https://github.com/stanislav2602/goblin-game-2)
-Игра на чистом JavaScript с настройкой Webpack, ESLint и CI через GitHub Actions.
+### Проектная работа · октябрь 2026 — ноябрь 2026
+Коммерческая платформа для карточек филиалов на Яндекс.Картах, 2ГИС и Google Business Profile.
 
-### 📸 [VKPhotoLoader](https://github.com/stanislav2602/VKPhotoLoader)
-Загрузка фотографий через VK API на Python.
+- Слой адаптеров: создание, правка, привязка и закрытие карточек через один внутренний контракт, без размазывания логики площадок по всему бэкенду
+- Очередь изменений и воркеры: retry, таймауты, защита от конфликтов при параллельных правках
+- Массовый импорт/экспорт Excel (карточки, товары, цены)
+- Личный кабинет на React / Redux Toolkit: таблицы, фильтры, статусы синхронизации
+- Журнал аудита действий по карточкам
 
-### 🤖 [English Telegram Bot](https://github.com/stanislav2602/english-telegram-bot)
-Бот для изучения английских слов на Python с использованием Telegram Bot API.
+### Стажировка · март 2026 — июнь 2026
+Интеграции в продукт агентства. По итогам рекомендован к сотрудничеству, затем переведён на оплачиваемый проект.
+
+- Ozon Seller API: отзывы, вопросы и ответы, проверка дублей, ответы по промптам, биллинг
+- Google Business Profile: OAuth, локации, отзывы, публикация ответов, тарификация
+- Лимиты (hard-stop): после исчерпания тарифа интеграция перестаёт слать сообщения в Telegram, VK, MAX, 2ГИС, Яндекс
+- Docker, фильтры, настройки, базовая аналитика
+
+---
+
+## Избранные проекты
+
+### [My Cloud](https://github.com/stanislav2602/my-cloud-diplom-) — облачное хранилище
+Дипломный full-stack: Django + DRF + PostgreSQL + JWT, React + Redux Toolkit.  
+Загрузка и скачивание файлов, переименование, удаление, публичные ссылки, роли пользователей.  
+
+### Коммерческая платформа карточек филиалов
+Закрытый репозиторий. Стек: Django, DRF, PostgreSQL, воркеры, React, Excel.  
+Унификация API трёх площадок, очередь синхронизации, кабинет оператора.
 
 ### [HH Smart Parser](https://github.com/stanislav2602/hh_smart_parser)
-Telegram-бот, который ищет вакансии на hh.ru и оценивает их под резюме с помощью локальной LLM (Ollama).
+Telegram-бот: вакансии с hh.ru и оценка под резюме через локальную LLM (Ollama).
 
-### [Finance](https://github.com/stanislav2602/Finance)
-Приложение для учёта денег в рублях: доходы, расходы, категории, бюджет на месяц и графики.
+### [Alica Bot](https://github.com/stanislav2602/Alice_bot)
+Telegram-бот для управления Яндекс Станцией по локальной сети (протокол Glagol, WebSocket).
 
-### [Alica_bot](https://github.com/stanislav2602/Alice_bot)
-Telegram-бот для удалённого управления Яндекс Станцией через Glagol
-
-##
-
-## 🎓 Образование
-
-**Нетология** — курсы по Python-разработке:
-- Профессиональная работа с Python
-- Django: создание backend-приложений
-- ООП и работа с API
-- Базы данных для Python-разработчиков
-- React: библиотека №1 в современной фронтенд-разработке
-- JavaScript: углубленный курс веб-разработки
-- Git — система контроля версий
-- HTML и CSS: основы веб-верстки
-
-**Айтилогия** — интенсив «Frontend: Start»
+Другие репозитории: [Finance](https://github.com/stanislav2602/Finance), [Goblin Game](https://github.com/stanislav2602/goblin-game-2), [English Telegram Bot](https://github.com/stanislav2602/english-telegram-bot), [VKPhotoLoader](https://github.com/stanislav2602/VKPhotoLoader).
 
 ---
 
-## 📫 Контакты
+## Образование
 
-- Telegram: [@PYdevGS]
-- Email: [stanislav2602@yandex.ru]
+**Нетология** — Python / Django / React (full-stack веб-разработка). Диплом: My Cloud.  
+**Айтилогия** — интенсив Frontend: Start.
+
+---
+
+## Контакты
+
+- Telegram: [@PYdevGS](https://t.me/PYdevGS)
+- Email: [stanislav2602@yandex.ru](mailto:stanislav2602@yandex.ru)
+- GitHub: [stanislav2602](https://github.com/stanislav2602)
