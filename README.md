@@ -61,6 +61,8 @@ Telegram-бот, который ищет вакансии на hh.ru и оцен
 ### [Alica_bot](https://github.com/stanislav2602/Alice_bot)
 Telegram-бот для удалённого управления Яндекс Станцией через Glagol
 
+##
+
 ## 🎓 Образование
 
 **Нетология** — курсы по Python-разработке:
